@@ -1,3 +1,13 @@
 **1. SSL/TLS encrypted traffic**
+* SSL/TLS Packets detection
+* SSL/TLS Handshake
+* Protocol details
+* SSL/TLS packet dissection using Wireshark
+* SSL/TLS MITM using CANAPE
+* On-the-fly STARTTLS decryption using CANAPE
 
 **2. Compressed traffic**
+
+**3. .NET Binary Serialized**
+
+**4. Java Serialized**
