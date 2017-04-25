@@ -7,7 +7,13 @@
 * On-the-fly STARTTLS decryption using CANAPE
 
 **2. Compressed traffic**
+* Zlib (RFC 1950)
+* Gzip (RFC 1952)
+* Deflate (RFC 1951)
+* Tool: Compression Identifier
+* Real Example using CANAPE
 
 **3. .NET Binary Serialized**
+
 
 **4. Java Serialized**
