@@ -1,5 +1,5 @@
 **1. SSL/TLS encrypted traffic**
-* [SSL/TLS Packets detection](1.1.-SSL-TLS-Packets-detection
+* [SSL/TLS Packets detection](../1.1.-SSL-TLS-Packets-detection)
 * SSL/TLS Handshake
 * Protocol details
 * SSL/TLS packet dissection using Wireshark
