@@ -1,6 +1,6 @@
 **1. SSL/TLS encrypted traffic**
 * [SSL/TLS Packets detection](../1.1.-SSL-TLS-Packets-detection)
-* SSL/TLS Handshake
+* [SSL/TLS Handshake](../1.2.-SSL-TLS-Handshake)
 * Protocol details
 * SSL/TLS packet dissection using Wireshark
 * SSL/TLS MITM using CANAPE
