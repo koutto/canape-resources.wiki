@@ -5,8 +5,11 @@
 * [SSL/TLS packet dissection using Wireshark](1.4.-SSL-TLS-packet-dissection-using-Wireshark)
 * [SSL/TLS MITM using CANAPE](1.5.-SSL-TLS-MITM-using-CANAPE)
 * On-the-fly STARTTLS decryption using CANAPE
-  * Initial configuration
+  * [Initial configuration](1.6.1.-Initial-configuration)
   * Identification of STARTTLS-like traffic
+  * States handling (pre/post encryption)
+  * TLS packets parsing
+  * Decrypted packets
 
 **2. Compressed traffic**
 * Zlib (RFC 1950)
