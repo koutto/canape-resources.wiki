@@ -3,7 +3,7 @@
 * [SSL/TLS Handshake](1.2.-SSL-TLS-Handshake)
 * [Protocol details](1.3.-Protocol-details)
 * [SSL/TLS packet dissection using Wireshark](1.4.-SSL-TLS-packet-dissection-using-Wireshark)
-* SSL/TLS MITM using CANAPE
+* [SSL/TLS MITM using CANAPE](1.5.-SSL-TLS-MITM-using-CANAPE)
 * On-the-fly STARTTLS decryption using CANAPE
 
 **2. Compressed traffic**
