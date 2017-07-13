@@ -4,9 +4,9 @@
 * [Protocol details](1.3.-Protocol-details)
 * [SSL/TLS packet dissection using Wireshark](1.4.-SSL-TLS-packet-dissection-using-Wireshark)
 * [SSL/TLS MITM using CANAPE](1.5.-SSL-TLS-MITM-using-CANAPE)
-* On-the-fly STARTTLS decryption using CANAPE
+* [On-the-fly STARTTLS decryption using CANAPE](1.6.-On-the-fly-STARTTLS-decryption-using-CANAPE)
   * [Initial configuration](1.6.1.-Initial-configuration)
-  * Identification of STARTTLS-like traffic
+  * [Identification of STARTTLS-like traffic](1.6.2.-Identification-of-STARTTLS-like-traffic)
   * States handling (pre/post encryption)
   * TLS packets parsing
   * Decrypted packets
