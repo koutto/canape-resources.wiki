@@ -9,7 +9,7 @@
   * [Identification of STARTTLS-like traffic](1.6.2.-Identification-of-STARTTLS-like-traffic)
   * [States (pre/post encryption)](1.6.3.-States-(pre-post-encryption))
   * [TLS packets parsing](1.6.4.-TLS-Packets-parsing)
-  * Decrypted packets
+  * [Decrypted packets](1.6.5.-Decrypted-packets)
 
 **2. Compressed traffic**
 * Zlib (RFC 1950)
