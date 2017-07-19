@@ -7,7 +7,7 @@
 * [On-the-fly STARTTLS decryption using CANAPE](1.6.-On-the-fly-STARTTLS-decryption-using-CANAPE)
   * [Initial configuration](1.6.1.-Initial-configuration)
   * [Identification of STARTTLS-like traffic](1.6.2.-Identification-of-STARTTLS-like-traffic)
-  * States handling (pre/post encryption)
+  * [States (pre/post encryption)](1.6.3.-States-(pre-post-encryption))
   * TLS packets parsing
   * Decrypted packets
 
